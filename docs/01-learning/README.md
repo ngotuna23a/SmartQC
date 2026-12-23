@@ -1,0 +1,29 @@
+# Learning Roadmap
+
+**Proposed** · [Tổng quan](../../README.md) · [Roadmap dự án](../04-management/roadmap.md)
+
+Học theo một câu hỏi thực tế trong từng giai đoạn. Mỗi bài cần có sản phẩm người học tự thực hiện, cách kiểm tra và điều còn chưa chắc chắn. Chưa có bài thực hành SmartQC được ghi nhận hoàn thành.
+
+| Thứ tự | Câu hỏi học tập | Bằng chứng để mentor review |
+| --- | --- | --- |
+| 1. Top-down và XMind | Tách chuẩn bị mẫu, thiết lập lệnh, phát hành và nhập kết quả thế nào? | Mind Map có mục tiêu, đầu vào, đầu ra, bước lặp và câu hỏi cần hỏi lại cho mỗi nhánh. |
+| 2. Requirements Engineering | Một lời kể dẫn tới User Story nào và có thể bị bác bỏ thế nào? | Chọn H1 hoặc H2, đối chiếu một story theo INVEST và viết thêm một phản ví dụ Given/When/Then. |
+| 3. Clean Code và SOLID | Cách tách đọc Excel khỏi quy tắc tính giới hạn để test độc lập? | Khi được duyệt thực hành, so sánh hai cách tổ chức trách nhiệm và test các biên ở BR-03. |
+| 4. Architecture và dữ liệu | Một mẫu, một Revision và một lần kiểm tra có quan hệ gì? | Sau khi xác nhận nghiệp vụ, giải thích C4 Context, ERD, khóa và ràng buộc bảo toàn lịch sử. |
+| 5. Testing và Git | Làm sao chứng minh sửa lỗi mà không đổi dữ liệu khác? | Truy từ AC tới test, tái hiện lỗi, ghi kết quả regression và trình bày một diff nhỏ để review. |
+
+## Bài học đầu tiên
+
+Chọn tình huống sửa một dòng trong bảng 50 dòng. Trong XMind, tách các bước bắt buộc và các bước chỉ xảy ra khi thao tác bị lỗi. Đánh dấu điều được kể lại bằng ID từ [nghiên cứu](../02-product/user-research.md). Với mỗi giả định còn lại, viết một câu hỏi có thể làm thay đổi [phạm vi MVP](../02-product/mvp-scope.md).
+
+## Design Patterns
+
+Trong lộ trình 10 pattern, ưu tiên khảo sát **Strategy** khi có nhiều cách diễn giải dung sai và **Observer** khi nhiều thành phần độc lập cần phản ứng với thay đổi. Trước mỗi bài, giải thích liệu một hàm hoặc lời gọi trực tiếp đã đủ chưa. Chọn các pattern tiếp theo theo vấn đề học tập cùng mentor.
+
+Với từng pattern, chuẩn bị ba đầu ra độc lập khi đến giai đoạn thực hành.
+
+1. Tình huống đời thực, hình minh họa, code và Unit Test.
+2. Ví dụ trong framework, ưu tiên .NET, chỉ rõ nơi pattern được sử dụng.
+3. Bài tập nâng cao có implementation, Unit Test, tình huống lỗi và nhận xét trade-off.
+
+Ghi tiến độ từng đầu ra kèm liên kết và kết quả kiểm tra. Việc học pattern không tạo yêu cầu đưa pattern đó vào SmartQC.
