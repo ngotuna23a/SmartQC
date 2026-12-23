@@ -9,7 +9,7 @@ Học theo một câu hỏi thực tế trong từng giai đoạn. Mỗi bài c�
 | 1. [Top-down và XMind](top-down.md) | Tách chuẩn bị mẫu, thiết lập lệnh, phát hành và nhập kết quả thế nào? | Mind Map có mục tiêu, đầu vào, đầu ra, bước lặp và câu hỏi cần hỏi lại cho mỗi nhánh. |
 | 2. [Requirements Engineering](requirements-engineering.md) | Một lời kể dẫn tới User Story nào và có thể bị bác bỏ thế nào? | Review H1 và US-02 theo INVEST, viết một phản ví dụ Given/When/Then cho BR-03. |
 | 3. [Clean Code và SOLID](clean-code-solid.md) | Làm sao kiểm tra Min/Max độc lập với bố cục Excel? | So sánh hai cách tổ chức trách nhiệm, tính một ví dụ mới và giải thích khi nào chặn xuất. |
-| 4. Architecture và dữ liệu | Một mẫu, một Revision và một lần kiểm tra có quan hệ gì? | Sau khi xác nhận nghiệp vụ, giải thích C4 Context, ERD, khóa và ràng buộc bảo toàn lịch sử. |
+| 4. [Kiến trúc và dữ liệu](architecture-and-data.md) | Làm sao mở lại kết quả theo đúng phiên bản đã dùng? | Phân biệt phạm vi P0 và mô hình lưu lịch sử giả định. Đề xuất khóa cho phép đo lặp và kiểm tra liên kết sai Revision. |
 | 5. Testing và Git | Làm sao chứng minh sửa lỗi mà không đổi dữ liệu khác? | Truy từ AC tới test, tái hiện lỗi, ghi kết quả regression và trình bày một diff nhỏ để review. |
 
 ## Bài thực hành
@@ -19,6 +19,8 @@ Mở [Bài 01 · Top-down Approach với XMind](top-down.md) và [nguồn Mind M
 Tiếp tục với [Bài 02 · Requirements Engineering](requirements-engineering.md). Đối chiếu ví dụ US-01 với một trường hợp mã lặp hợp lệ, sau đó tự đánh giá US-02.
 
 Trong [Bài 03 · Clean Code và SOLID](clean-code-solid.md), thử thay đổi vị trí một cột và tìm nguy cơ ghi đè dữ liệu. Dùng các bộ số nhỏ để kiểm tra BR-03 trước khi viết code.
+
+Trong [Bài 04 · Kiến trúc và dữ liệu](architecture-and-data.md), đối chiếu cùng một số đo với hai Revision. Dùng [C4 Context](maps/p0-context.svg) để xác định phạm vi và [ERD](maps/revision-erd.svg) để kiểm tra giả định về lịch sử.
 
 ## Design Patterns
 

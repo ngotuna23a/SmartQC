@@ -6,13 +6,13 @@ Bắt đầu từ [README](README.md) và [tiến độ](PROGRESS.md). Mục ti�
 
 ## Trạng thái khi chuẩn bị review
 
-- Bộ tài liệu đến hết Bài 02 đã được push trên `docs/project-initialization` tại `1ad4fec`. Tiếp tục trên branch này và đối chiếu HEAD, diff, file untracked trước khi làm việc.
+- Các bài học và tài liệu nghiên cứu cùng nằm trên `docs/project-initialization`. Kiểm tra HEAD, diff, file untracked và trạng thái đồng bộ với remote khi tiếp tục.
 - Tài liệu hiện gồm hướng dẫn làm việc, tổng quan, nghiên cứu, phạm vi đề xuất, lộ trình học và quản lý tiến độ. Chưa có ứng dụng, database hoặc test suite.
 - Từ ServicePass, kế thừa cách chia nhỏ vấn đề, ghi nguồn, nối User Story với Business Rule và Acceptance Criterion, tách bằng chứng kiểm thử khỏi kế hoạch. Không áp dụng nghiệp vụ, dữ liệu khảo sát, thiết kế hoặc thời hạn của dự án đó.
 
 ## Thứ tự tiếp tục
 
-Từ US-02 trong [Bài 02](docs/01-learning/requirements-engineering.md), tiếp tục với [Bài 03](docs/01-learning/clean-code-solid.md). Người học tự phân tích thay đổi bố cục Excel, tính một trường hợp mới và giải thích điều kiện xuất file. Pseudocode chỉ là ví dụ. Chưa có bằng chứng hoàn thành bài thực hành hoặc kết quả quan sát thực tế.
+[Bài 04](docs/01-learning/architecture-and-data.md) minh họa cách giữ kết quả gắn với đúng Revision. C4 mô tả P0 dự kiến. ERD giả định mỗi dòng có tối đa một kết quả trong một lần kiểm tra, ngoài phạm vi P0. Người học tự xem xét tình huống đo lặp. Chưa ghi nhận bài làm hay kết quả quan sát thực tế.
 
 1. E2 gồm cả chuẩn bị biểu mẫu và nhập kết quả. Dùng [phiếu T0–T4](docs/02-product/user-research.md#observation-sheet) cho hai lượt riêng. Chưa có baseline cho P0.
 2. Đối chiếu [quy trình Revision](docs/02-product/competitor-analysis.md) với cách người dùng sửa một dòng. Ghi thao tác, quan hệ lịch sử và cấu hình bị mất nếu có.
@@ -21,6 +21,6 @@ Từ US-02 trong [Bài 02](docs/01-learning/requirements-engineering.md), tiếp
 
 ## Kiểm tra và quyền còn chờ
 
-Kiểm tra link, anchor, whitespace và nội dung file untracked. Với Bài 03, đối chiếu các bộ số với BR-03 và AC-04–06. Chỉ ghi nhận Unit Test sau khi có code và kết quả chạy.
+Kiểm tra link, anchor, whitespace và file untracked. Khi sửa Bài 04, đối chiếu liên kết và số lượng thực thể trong SVG với ví dụ ở bài học. Bài 05 dự kiến tập trung vào Testing và Git. Chưa có ứng dụng để chạy test.
 
 Phạm vi hiện tại là nghiên cứu và tài liệu học tập. Sau mỗi phần việc đạt kiểm tra, tự commit và push theo [quy ước Git](AGENTS.md). Triển khai, cài dependency, tạo database, tạo Issue, mở PR hoặc merge vẫn cần quyền riêng.

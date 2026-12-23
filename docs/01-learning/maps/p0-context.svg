@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356"
+     role="img" aria-labelledby="p0-context-title p0-context-desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="p0-context-title">C4 System Context · SmartQC P0</title>
+  <desc id="p0-context-desc">Người thiết kế QC gửi bảng Excel cho SmartQC để kiểm tra, xem kết quả và nhận file mới nếu đủ điều kiện xuất.</desc>
+  <rect x="0" y="0" width="960" height="356" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="24" y="36" fill="#087568" font-size="14" font-weight="700" text-anchor="start">C4 SYSTEM CONTEXT   /   SMARTQC P0   ·   ĐỀ XUẤT</text>
+  <text x="24" y="76" fill="#17324D" font-size="26" font-weight="650" text-anchor="start">Ai kiểm tra bảng trước khi cấu hình biểu mẫu?</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#415B71"/>
+    </marker>
+  </defs>
+  <g stroke="#415B71" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="308" y1="168" x2="652" y2="168"/>
+    <line x1="652" y1="244" x2="308" y2="244"/>
+  </g>
+  <text x="480" y="156" fill="#415B71" font-size="14" font-weight="600" text-anchor="middle">GỬI BẢNG .XLSX</text>
+  <text x="480" y="232" fill="#415B71" font-size="14" font-weight="600" text-anchor="middle">TRẢ KẾT QUẢ</text>
+  <rect x="24" y="112" width="284" height="180" rx="8" fill="#F2F7FA" stroke="#829AAE" stroke-width="1.5"/>
+  <text x="44" y="148" fill="#415B71" font-size="13" font-weight="700" text-anchor="start">PERSON</text>
+  <text x="44" y="184" fill="#17324D" font-size="22" font-weight="650" text-anchor="start">Người thiết kế QC</text>
+  <text x="44" y="220" fill="#17324D" font-size="17" font-weight="400" text-anchor="start">Chuẩn bị chỉ tiêu, xem lỗi</text>
+  <text x="44" y="246" fill="#17324D" font-size="17" font-weight="400" text-anchor="start">và quyết định sửa bảng.</text>
+  <rect x="652" y="112" width="284" height="180" rx="8" fill="#E4F5F1" stroke="#087568" stroke-width="1.5"/>
+  <text x="672" y="148" fill="#087568" font-size="13" font-weight="700" text-anchor="start">SOFTWARE SYSTEM</text>
+  <text x="672" y="184" fill="#17324D" font-size="22" font-weight="650" text-anchor="start">SmartQC</text>
+  <text x="672" y="220" fill="#17324D" font-size="17" font-weight="400" text-anchor="start">Soát lỗi, tính Min/Max</text>
+  <text x="672" y="246" fill="#17324D" font-size="17" font-weight="400" text-anchor="start">và xuất file Excel mới.</text>
+  <text x="24" y="332" fill="#415B71" font-size="16" font-weight="400" text-anchor="start">Người thiết kế xem Preview, nhận file nếu đủ điều kiện và tự chuyển sang bước cấu hình.</text>
+</svg>
