@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="676" viewBox="0 0 960 676"
+     role="img" aria-labelledby="revision-erd-title revision-erd-desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="revision-erd-title">ERD · Biểu mẫu, phiên bản và lần kiểm tra</title>
+  <desc id="revision-erd-desc">Mỗi lần kiểm tra thuộc một phiên bản và mỗi kết quả phải tham chiếu một dòng của chính phiên bản đó.</desc>
+  <rect x="0" y="0" width="960" height="676" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="24" y="36" fill="#087568" font-size="14" font-weight="700" text-anchor="start">ERD   /   MÔ HÌNH HỌC TẬP   ·   NGOÀI P0</text>
+  <text x="24" y="76" fill="#17324D" font-size="26" font-weight="650" text-anchor="start">Giữ kết quả đo gắn với đúng phiên bản</text>
+  <g stroke="#415B71" stroke-width="1.6" fill="none">
+    <path d="M240 192 H352"/>
+    <path d="M608 192 H720"/>
+    <path d="M480 276 V380"/>
+    <path d="M828 276 V380"/>
+    <path d="M608 472 H720"/>
+  </g>
+  <text x="252" y="180" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="340" y="180" fill="#415B71" font-size="16" font-weight="650" text-anchor="end">0..*</text>
+  <text x="620" y="180" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="708" y="180" fill="#415B71" font-size="16" font-weight="650" text-anchor="end">0..*</text>
+  <text x="492" y="304" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="492" y="364" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1..*</text>
+  <text x="840" y="304" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="840" y="364" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">0..*</text>
+  <text x="620" y="460" fill="#415B71" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="708" y="460" fill="#415B71" font-size="16" font-weight="650" text-anchor="end">0..*</text>
+  <rect x="24" y="112" width="216" height="136" rx="8" fill="#FFFFFF" stroke="#829AAE" stroke-width="1.5"/>
+  <text x="40" y="135" fill="#415B71" font-size="12" font-weight="600" text-anchor="start">ENTITY</text>
+  <text x="40" y="161" fill="#17324D" font-size="20" font-weight="650" text-anchor="start">Form</text>
+  <path d="M24 174 h216" stroke="#829AAE" fill="none"/>
+  <text x="40" y="200" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># FormId</text>
+  <text x="40" y="226" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Name</text>
+  <rect x="352" y="112" width="256" height="164" rx="8" fill="#E4F5F1" stroke="#087568" stroke-width="1.5"/>
+  <text x="368" y="135" fill="#087568" font-size="12" font-weight="600" text-anchor="start">ENTITY</text>
+  <text x="368" y="161" fill="#17324D" font-size="20" font-weight="650" text-anchor="start">FormRevision</text>
+  <path d="M352 174 h256" stroke="#087568" fill="none"/>
+  <text x="368" y="200" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># RevisionId</text>
+  <text x="368" y="226" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">→ FormId</text>
+  <text x="368" y="252" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">RevisionNo</text>
+  <rect x="720" y="112" width="216" height="164" rx="8" fill="#FFFFFF" stroke="#829AAE" stroke-width="1.5"/>
+  <text x="736" y="135" fill="#415B71" font-size="12" font-weight="600" text-anchor="start">ENTITY</text>
+  <text x="736" y="161" fill="#17324D" font-size="20" font-weight="650" text-anchor="start">Inspection</text>
+  <path d="M720 174 h216" stroke="#829AAE" fill="none"/>
+  <text x="736" y="200" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># → RevisionId</text>
+  <text x="736" y="226" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># InspectionNo</text>
+  <text x="736" y="252" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">StartedAt</text>
+  <rect x="352" y="380" width="256" height="240" rx="8" fill="#FFFFFF" stroke="#829AAE" stroke-width="1.5"/>
+  <text x="368" y="403" fill="#415B71" font-size="12" font-weight="600" text-anchor="start">ENTITY</text>
+  <text x="368" y="429" fill="#17324D" font-size="20" font-weight="650" text-anchor="start">RevisionItem</text>
+  <path d="M352 442 h256" stroke="#829AAE" fill="none"/>
+  <text x="368" y="468" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># → RevisionId</text>
+  <text x="368" y="494" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># ItemNo</text>
+  <text x="368" y="520" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Code</text>
+  <text x="368" y="546" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Nominal</text>
+  <text x="368" y="572" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">LowerDeviation</text>
+  <text x="368" y="598" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">UpperDeviation</text>
+  <rect x="720" y="380" width="216" height="188" rx="8" fill="#FFFFFF" stroke="#829AAE" stroke-width="1.5"/>
+  <text x="736" y="403" fill="#415B71" font-size="12" font-weight="600" text-anchor="start">ENTITY</text>
+  <text x="736" y="429" fill="#17324D" font-size="20" font-weight="650" text-anchor="start">Measurement</text>
+  <path d="M720 442 h216" stroke="#829AAE" fill="none"/>
+  <text x="736" y="468" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># → RevisionId</text>
+  <text x="736" y="494" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># → InspectionNo</text>
+  <text x="736" y="520" fill="#17324D" font-size="16" font-weight="400" text-anchor="start"># → ItemNo</text>
+  <text x="736" y="546" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Value</text>
+  <text x="24" y="396" fill="#415B71" font-size="14" font-weight="700" text-anchor="start">KÝ HIỆU</text>
+  <text x="24" y="432" fill="#17324D" font-size="18" font-weight="650" text-anchor="start">#</text>
+  <text x="84" y="432" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Thuộc khóa chính</text>
+  <text x="24" y="464" fill="#17324D" font-size="18" font-weight="650" text-anchor="start">→</text>
+  <text x="84" y="464" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Thuộc khóa ngoại</text>
+  <text x="24" y="496" fill="#17324D" font-size="16" font-weight="650" text-anchor="start">1</text>
+  <text x="84" y="496" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Đúng một</text>
+  <text x="24" y="528" fill="#17324D" font-size="16" font-weight="650" text-anchor="start">0..*</text>
+  <text x="84" y="528" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Không hoặc nhiều</text>
+  <text x="24" y="560" fill="#17324D" font-size="16" font-weight="650" text-anchor="start">1..*</text>
+  <text x="84" y="560" fill="#17324D" font-size="16" font-weight="400" text-anchor="start">Ít nhất một</text>
+  <text x="24" y="652" fill="#415B71" font-size="16" font-weight="400" text-anchor="start">Giả định mỗi dòng có tối đa một kết quả trong một lần kiểm tra. Các trường mô tả được lược bớt.</text>
+</svg>
