@@ -32,7 +32,7 @@ Người thiết kế mất thời gian dựng bảng và đặt lệnh, có lú
 | Bằng chứng từ một người dùng | Mức độ chắc chắn |
 | --- | --- |
 | Thiết kế Excel và đặt lệnh Add-in tốn thời gian nhất. | Nhận xét cá nhân, chưa đo từng bước. |
-| Nhập liệu và kiểm tra 50 dòng mất gần 60 phút. | Thời gian tự báo cáo, chưa rõ có bao gồm thiết kế. |
+| Gần 60 phút cho 50 dòng gồm cả chuẩn bị biểu mẫu và nhập kết quả. | Thời gian tự báo cáo, chưa có số đo riêng cho từng công đoạn. |
 | 100 dòng mất khoảng 90 phút. | Ước tính của người dùng. |
 | Khó nhận ra bản hoàn chỉnh giữa nhiều ID và gặp khó khăn về ngôn ngữ. | Trải nghiệm trong môi trường cụ thể. |
 
@@ -71,7 +71,7 @@ Chỉ P0 được đề nghị cho lần thử đầu. [User Stories, Business R
 
 ## 10. Research and Learning
 
-[Learning Roadmap](docs/01-learning/README.md) bắt đầu với [Bài 01 · Top-down và XMind](docs/01-learning/top-down.md). Từ yêu cầu sửa một dòng trong bảng 50 dòng, người học xác định đầu ra, thao tác lặp và cách kiểm tra thay đổi.
+Theo [Learning Roadmap](docs/01-learning/README.md), [Bài 01 · Top-down và XMind](docs/01-learning/top-down.md) phân tích việc sửa một dòng trong bảng 50 dòng. [Bài 02 · Requirements Engineering](docs/01-learning/requirements-engineering.md) dùng tình huống hai dòng cùng mã để review US-01 theo INVEST và tìm trường hợp báo trùng sai.
 
 ## 11. Proposed Technology Stack
 
@@ -91,7 +91,7 @@ Sau Problem Validation, Phase 1 tập trung vào Smart Inspection Form Designer.
 
 ## 13. Success Metrics
 
-Mục tiêu đề xuất là **15–20 phút cho 50 dòng**. Cần xác nhận hai cách làm có cùng đầu vào, đầu ra và mốc đo trước khi so với gần 60 phút được kể lại. Theo dõi thêm lỗi bỏ sót, số vòng sửa, số dòng phải cấu hình lại và số mẫu độc lập tạo ngoài ý muốn. Chưa có kết quả benchmark.
+Mốc gần 60 phút gồm cả chuẩn bị biểu mẫu và nhập kết quả. Chưa có baseline riêng cho P0. Mục tiêu **15–20 phút cho 50 dòng** vẫn là đề xuất, cần xác định phạm vi đo. [Phiếu quan sát](docs/02-product/user-research.md#observation-sheet) tách thời gian chuẩn bị bảng, cấu hình, bàn giao và nhập kết quả. Theo dõi thêm lỗi bỏ sót, vòng sửa, số dòng phải cấu hình lại và số mẫu độc lập tạo ngoài ý muốn.
 
 ## 14. Risks and Limitations
 

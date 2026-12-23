@@ -43,14 +43,7 @@ Sơ đồ phân chia trách nhiệm. Chỉ nhánh đầu nằm trọn trong bài
 
 Đề nghị người tham gia diễn lại một lần sửa trên dữ liệu tổng hợp. Chỉ quan sát trong môi trường được phép. Không phát hành thật. Nếu chưa có Designer, ghi rõ phần chưa thể kiểm tra.
 
-| Mốc | Sự kiện cần ghi lại | Cách dùng |
-| --- | --- | --- |
-| T0 | Nhận bảng và yêu cầu sửa | Bắt đầu đo chuẩn bị. |
-| T1 | Đối chiếu xong 50 dòng, bảng sẵn sàng bàn giao | T1 − T0 là thời gian chuẩn bị. |
-| T2 | Cấu hình xong và xác định đúng bản sẵn sàng phát hành | T2 − T1 là thời gian chuyển tiếp. T2 − T0 là tổng đến cùng đầu ra. |
-| T3 | Bắt đầu nhập kết quả giả lập, nếu có | Ghi riêng để làm rõ mốc gần 60 phút trong E2. |
-
-Với từng lượt, ghi thời gian thao tác và chờ, số dòng kiểm tra, số dòng phải đặt lại lệnh, nguyên nhân quay lại và lỗi còn sót. Nếu bỏ qua một mốc, ghi “chưa quan sát” thay vì điền 0 phút.
+Dùng [phiếu quan sát T0–T4](../02-product/user-research.md#observation-sheet) cho lượt sửa mẫu. E2 gồm cả chuẩn bị biểu mẫu và nhập kết quả. Ghi riêng thời gian đến khi bảng sẵn sàng bàn giao, thời gian cấu hình và thời gian nhập kết quả. Nếu chỉ thử một dòng CT-17, chưa thể suy ra thời gian nhập 50 dòng.
 
 **Hai tình huống cần phân biệt** — Nếu ID đổi nhưng lịch sử vẫn liên tục và lệnh còn nguyên, hãy kiểm tra cách người dùng tìm bản hiện hành. Nếu đúng bản nhưng lệnh mất sau khi đổi bố cục, hãy tìm thao tác làm mất liên kết. Đối chiếu [tài liệu Revision](../02-product/competitor-analysis.md) trước khi kết luận có mẫu trùng.
 

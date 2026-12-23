@@ -33,5 +33,5 @@
 - Đầu vào · Mẫu giả lập đã chọn
 - Đầu ra · Giới hạn CT-17 hiển thị và mốc bắt đầu nhập
 - Khi sai · Nếu Max vẫn là 10,20 mm, kiểm tra lại bản và lệnh
-- Lời kể E2 · Gần 60 phút cho 50 dòng, chưa rõ mốc đo
+- Lời kể E2 · Gần 60 phút cho 50 dòng gồm chuẩn bị biểu mẫu và nhập kết quả
 - Câu hỏi · Anh/chị bắt đầu và kết thúc tính giờ ở thao tác nào?

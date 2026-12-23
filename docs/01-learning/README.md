@@ -7,14 +7,16 @@ Học theo một câu hỏi thực tế trong từng giai đoạn. Mỗi bài c�
 | Thứ tự | Câu hỏi học tập | Bằng chứng để mentor review |
 | --- | --- | --- |
 | 1. Top-down và XMind | Tách chuẩn bị mẫu, thiết lập lệnh, phát hành và nhập kết quả thế nào? | Mind Map có mục tiêu, đầu vào, đầu ra, bước lặp và câu hỏi cần hỏi lại cho mỗi nhánh. |
-| 2. Requirements Engineering | Một lời kể dẫn tới User Story nào và có thể bị bác bỏ thế nào? | Chọn H1 hoặc H2, đối chiếu một story theo INVEST và viết thêm một phản ví dụ Given/When/Then. |
+| 2. [Requirements Engineering](requirements-engineering.md) | Một lời kể dẫn tới User Story nào và có thể bị bác bỏ thế nào? | Review H1 và US-02 theo INVEST, viết một phản ví dụ Given/When/Then cho BR-03. |
 | 3. Clean Code và SOLID | Cách tách đọc Excel khỏi quy tắc tính giới hạn để test độc lập? | Khi được duyệt thực hành, so sánh hai cách tổ chức trách nhiệm và test các biên ở BR-03. |
 | 4. Architecture và dữ liệu | Một mẫu, một Revision và một lần kiểm tra có quan hệ gì? | Sau khi xác nhận nghiệp vụ, giải thích C4 Context, ERD, khóa và ràng buộc bảo toàn lịch sử. |
 | 5. Testing và Git | Làm sao chứng minh sửa lỗi mà không đổi dữ liệu khác? | Truy từ AC tới test, tái hiện lỗi, ghi kết quả regression và trình bày một diff nhỏ để review. |
 
-## Bài học đầu tiên
+## Bài thực hành
 
 Mở [Bài 01 · Top-down Approach với XMind](top-down.md) và [nguồn Mind Map](maps/top-down.md). Bài mẫu đổi một giới hạn của CT-17. Bài tự làm thay đổi vị trí dòng để kiểm tra cách nhận diện chỉ tiêu và cấu hình liên quan.
+
+Tiếp tục với [Bài 02 · Requirements Engineering](requirements-engineering.md). Đối chiếu ví dụ US-01 với một trường hợp mã lặp hợp lệ, sau đó tự đánh giá US-02.
 
 ## Design Patterns
 
