@@ -6,7 +6,7 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 
 | Hạng mục | Trạng thái | Bằng chứng và giới hạn |
 | --- | --- | --- |
-| Khởi tạo tài liệu | Implemented | Bộ tài liệu ban đầu đã được push lên branch `docs/project-initialization` tại `9c9cf7f`. |
+| Khởi tạo tài liệu | Implemented | [PR #1](https://github.com/ngotuna23a/SmartQC/pull/1) đã merge tài liệu nghiên cứu và Bài 01–04 vào `main` tại `d64e39b`. |
 | Tài liệu Bài 01 | Implemented | [Top-down và XMind](docs/01-learning/top-down.md) có ví dụ tổng hợp và bài tự làm. Chưa có bằng chứng hoàn thành của người học hoặc kết quả quan sát. |
 | Tài liệu Bài 02 | Implemented | [Requirements Engineering](docs/01-learning/requirements-engineering.md) có ví dụ INVEST cho US-01 và bài tự làm US-02. Chưa ghi nhận hoàn thành bài tập. |
 | Tài liệu Bài 03 | Implemented | [Clean Code và SOLID](docs/01-learning/clean-code-solid.md) có hai ví dụ pseudocode và năm tình huống kiểm tra. Chưa có bài làm của người học hoặc Unit Test sản phẩm. |

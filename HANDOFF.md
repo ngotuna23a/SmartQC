@@ -6,7 +6,7 @@ Bắt đầu từ [README](README.md) và [tiến độ](PROGRESS.md). Mục ti�
 
 ## Trạng thái khi chuẩn bị review
 
-- Các bài học và tài liệu nghiên cứu cùng nằm trên `docs/project-initialization`. Kiểm tra HEAD, diff, file untracked và trạng thái đồng bộ với remote khi tiếp tục.
+- Tài liệu khởi tạo và Bài 01–04 đã vào `main` qua [PR #1](https://github.com/ngotuna23a/SmartQC/pull/1). Tiếp tục các bài học trên `main` theo [quy ước Git](AGENTS.md). Kiểm tra branch, HEAD, diff, file untracked và trạng thái đồng bộ với remote trước khi làm việc.
 - Tài liệu hiện gồm hướng dẫn làm việc, tổng quan, nghiên cứu, phạm vi đề xuất, lộ trình học và quản lý tiến độ. Chưa có ứng dụng, database hoặc test suite.
 - Từ ServicePass, kế thừa cách chia nhỏ vấn đề, ghi nguồn, nối User Story với Business Rule và Acceptance Criterion, tách bằng chứng kiểm thử khỏi kế hoạch. Không áp dụng nghiệp vụ, dữ liệu khảo sát, thiết kế hoặc thời hạn của dự án đó.
 
