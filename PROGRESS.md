@@ -9,6 +9,7 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 | Khởi tạo tài liệu | Implemented | Bộ tài liệu ban đầu đã được push lên branch `docs/project-initialization` tại `9c9cf7f`. |
 | Tài liệu Bài 01 | Implemented | [Top-down và XMind](docs/01-learning/top-down.md) có ví dụ tổng hợp và bài tự làm. Chưa có bằng chứng hoàn thành của người học hoặc kết quả quan sát. |
 | Tài liệu Bài 02 | Implemented | [Requirements Engineering](docs/01-learning/requirements-engineering.md) có ví dụ INVEST cho US-01 và bài tự làm US-02. Chưa ghi nhận hoàn thành bài tập. |
+| Tài liệu Bài 03 | Implemented | [Clean Code và SOLID](docs/01-learning/clean-code-solid.md) có hai ví dụ pseudocode và năm tình huống kiểm tra. Chưa có bài làm của người học hoặc Unit Test sản phẩm. |
 | Xác thực vấn đề | In Progress | [E2](docs/02-product/user-research.md) đã làm rõ mốc gần 60 phút gồm cả chuẩn bị và nhập kết quả. Vẫn chỉ có lời kể từ một người. |
 | Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |

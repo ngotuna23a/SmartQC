@@ -16,4 +16,6 @@
 - Chỉ ghi nhận việc học khi có sản phẩm do người học thực hiện và bằng chứng có thể review. Không đưa lịch sử trao đổi hoặc thông tin về công cụ hỗ trợ soạn thảo vào tài liệu public.
 - Chỉ dùng ví dụ tổng hợp, ẩn danh. Loại bỏ dữ liệu sản xuất, thông tin nhận dạng, ảnh nội bộ, bản vẽ, metadata nhạy cảm, đường dẫn máy cá nhân và secrets trước khi chia sẻ.
 - Kiểm tra link, anchor, diff, file mới, tính nhất quán và dữ liệu nhạy cảm. Với thay đổi sản phẩm đã được duyệt, chạy test liên quan và ghi cả phần chưa kiểm tra được.
-- Ưu tiên tiếp tục trên branch hiện tại. Chỉ tạo branch mới khi thực sự cần tách công việc, chẳng hạn khi hai thay đổi cần được review hoặc phát hành độc lập. Dùng Conventional Commits. Chỉ stage, commit, push, tạo Issue, mở PR hoặc merge khi có quyền tương ứng. Không sửa repository tham khảo.
+- Ưu tiên tiếp tục trên branch hiện tại. Chỉ tạo branch mới khi thực sự cần tách công việc, chẳng hạn khi hai thay đổi cần được review hoặc phát hành độc lập.
+- Sau mỗi phần việc SmartQC đã hoàn thành, review diff và chạy các kiểm tra liên quan. Khi đạt, tự stage đúng thay đổi thuộc nhiệm vụ, commit theo Conventional Commits và push lên branch làm việc trên `origin`. Đối chiếu HEAD với GitHub và báo kết quả. Không đưa thay đổi ngoài phạm vi hoặc dữ liệu nhạy cảm lên remote. Nếu kiểm tra chưa đạt, xử lý trước khi push.
+- Tạo Issue, mở PR hoặc merge cần quyền riêng. Không sửa repository tham khảo.

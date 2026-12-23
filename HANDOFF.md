@@ -6,13 +6,13 @@ Bắt đầu từ [README](README.md) và [tiến độ](PROGRESS.md). Mục ti�
 
 ## Trạng thái khi chuẩn bị review
 
-- Bộ tài liệu khởi tạo và Bài 01 đã được push trên `docs/project-initialization` tại `cedb8ca`. Tiếp tục trên branch này và đối chiếu HEAD, diff, file untracked trước khi làm việc.
+- Bộ tài liệu đến hết Bài 02 đã được push trên `docs/project-initialization` tại `1ad4fec`. Tiếp tục trên branch này và đối chiếu HEAD, diff, file untracked trước khi làm việc.
 - Tài liệu hiện gồm hướng dẫn làm việc, tổng quan, nghiên cứu, phạm vi đề xuất, lộ trình học và quản lý tiến độ. Chưa có ứng dụng, database hoặc test suite.
 - Từ ServicePass, kế thừa cách chia nhỏ vấn đề, ghi nguồn, nối User Story với Business Rule và Acceptance Criterion, tách bằng chứng kiểm thử khỏi kế hoạch. Không áp dụng nghiệp vụ, dữ liệu khảo sát, thiết kế hoặc thời hạn của dự án đó.
 
 ## Thứ tự tiếp tục
 
-Sau [Bài 01](docs/01-learning/top-down.md), chuyển sang [Bài 02](docs/01-learning/requirements-engineering.md). Bài mẫu phân tích US-01. Người học tự review US-02 theo INVEST và viết phản ví dụ cho BR-03. Chưa có bài làm hoặc kết quả quan sát thực tế.
+Từ US-02 trong [Bài 02](docs/01-learning/requirements-engineering.md), tiếp tục với [Bài 03](docs/01-learning/clean-code-solid.md). Người học tự phân tích thay đổi bố cục Excel, tính một trường hợp mới và giải thích điều kiện xuất file. Pseudocode chỉ là ví dụ. Chưa có bằng chứng hoàn thành bài thực hành hoặc kết quả quan sát thực tế.
 
 1. E2 gồm cả chuẩn bị biểu mẫu và nhập kết quả. Dùng [phiếu T0–T4](docs/02-product/user-research.md#observation-sheet) cho hai lượt riêng. Chưa có baseline cho P0.
 2. Đối chiếu [quy trình Revision](docs/02-product/competitor-analysis.md) với cách người dùng sửa một dòng. Ghi thao tác, quan hệ lịch sử và cấu hình bị mất nếu có.
@@ -21,6 +21,6 @@ Sau [Bài 01](docs/01-learning/top-down.md), chuyển sang [Bài 02](docs/01-lea
 
 ## Kiểm tra và quyền còn chờ
 
-Bộ tài liệu tại `9c9cf7f` đã qua kiểm tra link, anchor và whitespace. Khi cập nhật bài học, kiểm tra thêm SVG, cấu trúc Markdown cho XMind và các file mới ngoài Git diff.
+Kiểm tra link, anchor, whitespace và nội dung file untracked. Với Bài 03, đối chiếu các bộ số với BR-03 và AC-04–06. Chỉ ghi nhận Unit Test sau khi có code và kết quả chạy.
 
-Phạm vi hiện tại là nghiên cứu và tài liệu học tập. Cần quyền riêng cho những lần commit và push tiếp theo, triển khai, cài dependency, tạo database, tạo Issue, mở PR hoặc merge.
+Phạm vi hiện tại là nghiên cứu và tài liệu học tập. Sau mỗi phần việc đạt kiểm tra, tự commit và push theo [quy ước Git](AGENTS.md). Triển khai, cài dependency, tạo database, tạo Issue, mở PR hoặc merge vẫn cần quyền riêng.
