@@ -1,6 +1,6 @@
 # Phạm vi MVP đề xuất
 
-**Proposed · Chờ chủ dự án và mentor review** · [Vấn đề](problem-statement.md) · [Nguồn E1–E6](user-research.md)
+**Proposed · Chờ chủ dự án và mentor review** · [Vấn đề](problem-statement.md) · [Nguồn E1–E7](user-research.md)
 
 ## Một tác vụ để thử trước
 
@@ -13,6 +13,8 @@ Người thiết kế QC có sẵn một bảng chỉ tiêu. Họ muốn kiểm 
 | P2 | Tạo mới tự do, nhận diện nhiều bố cục, giữ Merge/Border/Formatting, Duplicate Detection giữa các mẫu, Incremental Update và Version Management đầy đủ. | Cần thêm mẫu, quy tắc định danh, phạm vi lịch sử và thử nghiệm độ tương thích. |
 
 P0 chỉ phát hiện mã dòng trùng trong một bảng. Việc phát hiện hai biểu mẫu trùng là bài toán khác. Ngoài MVP còn có phát hành trực tiếp, thay thế Add-in, nhập kết quả trên tablet, phân quyền, Offline Sync, Reporting và AI.
+
+[Bảng giả lập](form-walkthrough.md) tách mỗi hạng mục số thành một hàng. E7 cho thấy mẫu công việc có thể dùng hai hàng cho một hạng mục và có cả kết quả dạng chữ. Năm cột của BR-01 mô tả yêu cầu đo. Các cột kết quả đánh số trên mẫu thuộc bước nhập liệu. Chưa xác định được vị trí đo từ các ảnh.
 
 ## User Stories cho người thiết kế QC
 

@@ -12,7 +12,8 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 | Tài liệu Bài 03 | Implemented | [Clean Code và SOLID](docs/01-learning/clean-code-solid.md) có hai ví dụ pseudocode và năm tình huống kiểm tra. Chưa có bài làm của người học hoặc Unit Test sản phẩm. |
 | Tài liệu Bài 04 | Implemented | [Kiến trúc và dữ liệu](docs/01-learning/architecture-and-data.md) có C4 Context đề xuất và ERD học tập ngoài P0. Chưa xác nhận yêu cầu đo lặp hoặc thiết kế lưu trữ. |
 | Tài liệu Bài 05 | Implemented | [Testing Strategy và Git Workflow](docs/01-learning/testing-and-git.md) có 13 test case dự kiến, bài mẫu regression và ví dụ Git. Chưa chạy test sản phẩm. |
-| Xác thực vấn đề | In Progress | [E2](docs/02-product/user-research.md) đã làm rõ mốc gần 60 phút gồm cả chuẩn bị và nhập kết quả. Vẫn chỉ có lời kể từ một người. |
+| Xác thực vấn đề | In Progress | [E1–E7](docs/02-product/user-research.md) gồm lời kể của một người và bốn ảnh công việc. Chưa xác định đơn vị đếm trong E2 hay cách nhận diện vị trí đo. |
+| Dữ liệu cho hai lượt A và B | Verified | [Workbook giả lập](docs/02-product/form-walkthrough.md) mở được trong Excel. Đã đối chiếu 50 mã theo thứ tự và 100 giới hạn với đáp án. Chưa đo thời gian hay thử trên Designer và iPad. |
 | Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |
 | Phạm vi thử nghiệm | Proposed | [3 User Stories, 4 Business Rules và 13 Acceptance Criteria](docs/02-product/mvp-scope.md) đang được review. AC-10 đến AC-13 phân biệt cảnh báo mã lặp với lỗi chặn xuất. Chưa chạy test sản phẩm. |
@@ -20,4 +21,4 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 
 ## Mốc tiếp theo
 
-Dùng [phiếu quan sát](docs/02-product/user-research.md#observation-sheet) cho hai lượt tạo mới và sửa mẫu. Xác định thời gian riêng cho P0, số vòng sửa và quan hệ giữa các Revision. Xác minh cách phân biệt vị trí đo trên mẫu hiện tại.
+Dùng [phiếu quan sát](docs/02-product/user-research.md#observation-sheet) cho hai lượt tạo mới và sửa mẫu. Ghi riêng số hạng mục, số hàng Excel, số ô nhập, thời gian cho P0, số vòng sửa và quan hệ giữa các Revision. Xác minh cách phân biệt vị trí đo trên mẫu hiện tại.

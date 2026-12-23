@@ -4,16 +4,17 @@
 
 ## Bằng chứng hiện có
 
-Nguồn là tóm tắt một cuộc phỏng vấn với **một người** sử dụng Excel và ConMas i-Reporter trong sản xuất. Chưa có phép đo độc lập, mẫu đại diện hoặc quan sát trực tiếp trong bộ tài liệu này.
+E1–E6 dựa trên lời kể của **một người** sử dụng Excel và ConMas i-Reporter trong sản xuất. E7 dựa trên bốn ảnh công việc do chủ dự án cung cấp. Chưa có phép đo độc lập hoặc quan sát trực tiếp thao tác.
 
 | ID | Ghi nhận | Giới hạn diễn giải |
 | --- | --- | --- |
 | E1 | Thiết kế Excel và đặt lệnh Add-in được xem là hai công đoạn tốn thời gian nhất. | Chưa biết tỷ trọng từng bước. |
-| E2 | Theo lời kể đã được làm rõ, gần 60 phút cho 50 dòng gồm cả chuẩn bị biểu mẫu và nhập kết quả. | Chưa đo riêng từng công đoạn, chưa rõ có tính thời gian chờ. |
+| E2 | Theo lời kể đã được làm rõ, gần 60 phút cho 50 dòng gồm cả chuẩn bị biểu mẫu và nhập kết quả. | Chưa đo riêng từng công đoạn, chưa rõ đơn vị “dòng” và có tính thời gian chờ hay không. |
 | E3 | Người dùng ước tính khoảng 90 phút cho 100 dòng. | Chưa đo. Không ngoại suy quan hệ tuyến tính. |
 | E4 | Thiết kế sai hoặc thiếu dữ liệu có thể dẫn đến làm lại. | Chưa biết loại lỗi, tần suất và chi phí sửa. |
 | E5 | Khi import lại, người dùng cho biết phải tạo mới, gặp nhiều ID và khó biết bản nào hoàn chỉnh. | Chưa phân biệt định nghĩa độc lập, Revision và bản nhập liệu. |
 | E6 | Người dùng gặp khó khăn vì giao diện họ sử dụng chưa có tiếng Việt. | Chưa xác minh phiên bản, cấu hình ngôn ngữ hoặc ảnh hưởng tới thời gian. |
+| E7 | [Bốn ảnh Excel, Designer và iPad](form-walkthrough.md) cho thấy hạng mục có thể trải trên hai hàng và có nhiều kiểu kết quả. | Hai trang iPad có dấu TEST. Chưa xác định cách phân biệt vị trí đo hoặc nguồn của đánh giá từng dòng. |
 
 ## Buổi quan sát tiếp theo · Proposed
 
@@ -29,7 +30,7 @@ Nguồn là tóm tắt một cuộc phỏng vấn với **một người** sử 
 
 **Phiếu quan sát đề xuất** · Chưa có kết quả đo. E2 gộp cả chuẩn bị và nhập kết quả. Cần đo riêng từng phần trước khi chọn baseline cho P0.
 
-Dùng cùng cách ghi cho hai lượt độc lập. Chỉ dùng dữ liệu tổng hợp trong môi trường được phép, dừng trước thao tác phát hành thật. Nếu không có môi trường nhập thử, ghi “chưa quan sát” ở mốc tương ứng.
+Dùng [bảng nguồn, hướng dẫn và đáp án](form-walkthrough.md) cho hai lượt độc lập. Trong bài thử, “50 dòng” quy ước là 50 hạng mục. Chỉ dùng dữ liệu tổng hợp trong môi trường được phép, dừng trước thao tác phát hành thật. Nếu không có môi trường nhập thử, ghi “chưa quan sát” ở mốc tương ứng.
 
 | Lượt | Tác vụ | Điểm cần đối chiếu |
 | --- | --- | --- |
@@ -52,7 +53,7 @@ Nếu thao tác đặt lệnh xen kẽ với dựng bảng, ghi thời điểm c
 
 | Trường cần ghi | Nội dung cần thu |
 | --- | --- |
-| Bối cảnh | Lượt A hoặc B, cách làm, số dòng, vai trò, phiên bản phần mềm, quyền thao tác. |
+| Bối cảnh | Lượt A hoặc B, cách làm, số hạng mục, số hàng Excel chứa các hạng mục, số ô kết quả cần nhập và đã nhập, vai trò, phiên bản phần mềm, quyền thao tác. |
 | Thời gian | T0, T1, T2, T3, T4 và các khoảng chờ. Ghi lý do nếu thiếu mốc. |
 | H1 · Thao tác lặp | Số dòng đặt giới hạn thủ công, số dòng dùng lại, thời gian tra cứu tiêu chuẩn. |
 | H2 · Vòng sửa | Lỗi đầu tiên xuất hiện ở đâu, phát hiện tại bước nào, số lần quay lại Excel, lỗi bỏ sót và cảnh báo sai. |

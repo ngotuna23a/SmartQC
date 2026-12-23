@@ -35,6 +35,7 @@ Người thiết kế mất thời gian dựng bảng và đặt lệnh, có lú
 | Gần 60 phút cho 50 dòng gồm cả chuẩn bị biểu mẫu và nhập kết quả. | Thời gian tự báo cáo, chưa có số đo riêng cho từng công đoạn. |
 | 100 dòng mất khoảng 90 phút. | Ước tính của người dùng. |
 | Khó nhận ra bản hoàn chỉnh giữa nhiều ID và gặp khó khăn về ngôn ngữ. | Trải nghiệm trong môi trường cụ thể. |
+| [Bốn ảnh công việc](docs/02-product/form-walkthrough.md) cho thấy hạng mục trải trên hai hàng và nhiều kiểu nhập kết quả. | Chưa xác định “50 dòng” đếm theo hạng mục, hàng Excel hay ô nhập. |
 
 [Chi tiết phỏng vấn và cách đo lại](docs/02-product/user-research.md). Chưa đủ dữ liệu để suy rộng ra thị trường.
 
@@ -97,7 +98,7 @@ Sau Problem Validation, Phase 1 tập trung vào Smart Inspection Form Designer.
 
 ## 13. Success Metrics
 
-Mốc gần 60 phút gồm cả chuẩn bị biểu mẫu và nhập kết quả. Chưa có baseline riêng cho P0. Mục tiêu **15–20 phút cho 50 dòng** vẫn là đề xuất, cần xác định phạm vi đo. [Phiếu quan sát](docs/02-product/user-research.md#observation-sheet) tách thời gian chuẩn bị bảng, cấu hình, bàn giao và nhập kết quả. Theo dõi thêm lỗi bỏ sót, vòng sửa, số dòng phải cấu hình lại và số mẫu độc lập tạo ngoài ý muốn.
+Đã chuẩn bị [hai lượt tạo mới và sửa mẫu](docs/02-product/form-walkthrough.md) với 50 hạng mục giả lập. Mốc gần 60 phút gồm cả chuẩn bị và nhập kết quả. Chưa có baseline riêng cho P0. Mục tiêu **15–20 phút cho 50 dòng** vẫn là đề xuất, cần xác định phạm vi đo. [Phiếu quan sát](docs/02-product/user-research.md#observation-sheet) tách thời gian chuẩn bị bảng, cấu hình, bàn giao và nhập kết quả. Theo dõi thêm lỗi bỏ sót, vòng sửa, số dòng phải cấu hình lại và số mẫu độc lập tạo ngoài ý muốn.
 
 ## 14. Risks and Limitations
 
