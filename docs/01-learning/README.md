@@ -10,7 +10,7 @@ Học theo một câu hỏi thực tế trong từng giai đoạn. Mỗi bài c�
 | 2. [Requirements Engineering](requirements-engineering.md) | Một lời kể dẫn tới User Story nào và có thể bị bác bỏ thế nào? | Review H1 và US-02 theo INVEST, viết một phản ví dụ Given/When/Then cho BR-03. |
 | 3. [Clean Code và SOLID](clean-code-solid.md) | Làm sao kiểm tra Min/Max độc lập với bố cục Excel? | So sánh hai cách tổ chức trách nhiệm, tính một ví dụ mới và giải thích khi nào chặn xuất. |
 | 4. [Kiến trúc và dữ liệu](architecture-and-data.md) | Làm sao mở lại kết quả theo đúng phiên bản đã dùng? | Phân biệt phạm vi P0 và mô hình lưu lịch sử giả định. Đề xuất khóa cho phép đo lặp và kiểm tra liên kết sai Revision. |
-| 5. Testing và Git | Làm sao chứng minh sửa lỗi mà không đổi dữ liệu khác? | Truy từ AC tới test, tái hiện lỗi, ghi kết quả regression và trình bày một diff nhỏ để review. |
+| 5. [Testing Strategy và Git Workflow](testing-and-git.md) | Làm sao phát hiện lỗi cho phép xuất nhầm khi bảng có cả cảnh báo và lỗi? | Thiết kế hai test case và ghi chú review cho diff thay đổi BR-04. |
 
 ## Bài thực hành
 
@@ -21,6 +21,8 @@ Tiếp tục với [Bài 02 · Requirements Engineering](requirements-engineerin
 Trong [Bài 03 · Clean Code và SOLID](clean-code-solid.md), thử thay đổi vị trí một cột và tìm nguy cơ ghi đè dữ liệu. Dùng các bộ số nhỏ để kiểm tra BR-03 trước khi viết code.
 
 Trong [Bài 04 · Kiến trúc và dữ liệu](architecture-and-data.md), đối chiếu cùng một số đo với hai Revision. Dùng [C4 Context](maps/p0-context.svg) để xác định phạm vi và [ERD](maps/revision-erd.svg) để kiểm tra giả định về lịch sử.
+
+Trong [Bài 05 · Testing Strategy và Git Workflow](testing-and-git.md), so sánh AC-10 với AC-11, rồi tự thiết kế kiểm thử cho biến thể của AC-13. Các kịch bản đang ở mức thiết kế.
 
 ## Design Patterns
 

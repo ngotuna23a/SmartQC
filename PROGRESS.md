@@ -11,6 +11,7 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 | Tài liệu Bài 02 | Implemented | [Requirements Engineering](docs/01-learning/requirements-engineering.md) có ví dụ INVEST cho US-01 và bài tự làm US-02. Chưa ghi nhận hoàn thành bài tập. |
 | Tài liệu Bài 03 | Implemented | [Clean Code và SOLID](docs/01-learning/clean-code-solid.md) có hai ví dụ pseudocode và năm tình huống kiểm tra. Chưa có bài làm của người học hoặc Unit Test sản phẩm. |
 | Tài liệu Bài 04 | Implemented | [Kiến trúc và dữ liệu](docs/01-learning/architecture-and-data.md) có C4 Context đề xuất và ERD học tập ngoài P0. Chưa xác nhận yêu cầu đo lặp hoặc thiết kế lưu trữ. |
+| Tài liệu Bài 05 | Implemented | [Testing Strategy và Git Workflow](docs/01-learning/testing-and-git.md) có 13 test case dự kiến, bài mẫu regression và ví dụ Git. Chưa chạy test sản phẩm. |
 | Xác thực vấn đề | In Progress | [E2](docs/02-product/user-research.md) đã làm rõ mốc gần 60 phút gồm cả chuẩn bị và nhập kết quả. Vẫn chỉ có lời kể từ một người. |
 | Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |

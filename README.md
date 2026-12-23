@@ -71,12 +71,13 @@ Chỉ P0 được đề nghị cho lần thử đầu. [User Stories, Business R
 
 ## 10. Research and Learning
 
-[Learning Roadmap](docs/01-learning/README.md) kết nối bốn bài học trên cùng một biểu mẫu QC.
+[Learning Roadmap](docs/01-learning/README.md) kết nối năm bài học trên cùng một biểu mẫu QC.
 
 1. [Top-down và XMind](docs/01-learning/top-down.md) phân tích việc sửa một dòng trong bảng 50 dòng.
 2. [Requirements Engineering](docs/01-learning/requirements-engineering.md) dùng tình huống hai dòng cùng mã để review US-01 theo INVEST.
 3. [Clean Code và SOLID](docs/01-learning/clean-code-solid.md) tách phép tính Min/Max khỏi việc đọc, ghi Excel và đối chiếu các trường hợp biên của BR-03.
 4. [Kiến trúc và dữ liệu](docs/01-learning/architecture-and-data.md) minh họa C4 System Context của P0 và ERD giả định cho bài toán lưu lịch sử ngoài P0.
+5. [Testing Strategy và Git Workflow](docs/01-learning/testing-and-git.md) đối chiếu 13 tiêu chí nghiệm thu với test case dự kiến và hướng dẫn review một diff thực tế.
 
 ## 11. Proposed Technology Stack
 
