@@ -14,7 +14,7 @@ Học theo một câu hỏi thực tế trong từng giai đoạn. Mỗi bài c�
 
 ## Bài học đầu tiên
 
-Chọn tình huống sửa một dòng trong bảng 50 dòng. Trong XMind, tách các bước bắt buộc và các bước chỉ xảy ra khi thao tác bị lỗi. Đánh dấu điều được kể lại bằng ID từ [nghiên cứu](../02-product/user-research.md). Với mỗi giả định còn lại, viết một câu hỏi có thể làm thay đổi [phạm vi MVP](../02-product/mvp-scope.md).
+Mở [Bài 01 · Top-down Approach với XMind](top-down.md) và [nguồn Mind Map](maps/top-down.md). Bài mẫu đổi một giới hạn của CT-17. Bài tự làm thay đổi vị trí dòng để kiểm tra cách nhận diện chỉ tiêu và cấu hình liên quan.
 
 ## Design Patterns
 

@@ -71,7 +71,7 @@ Chỉ P0 được đề nghị cho lần thử đầu. [User Stories, Business R
 
 ## 10. Research and Learning
 
-Kết hợp xác minh nghiệp vụ với học Software Engineering và AI Engineering. [Learning Roadmap](docs/01-learning/README.md) bắt đầu bằng Top-down Approach và XMind, sau đó nối yêu cầu với ví dụ biên và cách kiểm thử.
+[Learning Roadmap](docs/01-learning/README.md) bắt đầu với [Bài 01 · Top-down và XMind](docs/01-learning/top-down.md). Từ yêu cầu sửa một dòng trong bảng 50 dòng, người học xác định đầu ra, thao tác lặp và cách kiểm tra thay đổi.
 
 ## 11. Proposed Technology Stack
 

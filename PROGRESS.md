@@ -6,7 +6,8 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 
 | Hạng mục | Trạng thái | Bằng chứng và giới hạn |
 | --- | --- | --- |
-| Khởi tạo tài liệu | Implemented | [README](README.md), [quy ước](AGENTS.md), [lộ trình học](docs/01-learning/README.md) và [roadmap](docs/04-management/roadmap.md) đã có bản local để review. |
+| Khởi tạo tài liệu | Implemented | Bộ tài liệu ban đầu đã được push lên branch `docs/project-initialization` tại `9c9cf7f`. |
+| Tài liệu Bài 01 | Implemented | [Top-down và XMind](docs/01-learning/top-down.md) có ví dụ tổng hợp và bài tự làm. Chưa có bằng chứng hoàn thành của người học hoặc kết quả quan sát. |
 | Xác thực vấn đề | In Progress | [Sáu ghi nhận](docs/02-product/user-research.md) từ một người, chưa quan sát hoặc đo độc lập. |
 | Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |
