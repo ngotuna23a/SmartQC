@@ -35,7 +35,7 @@ Người thiết kế mất thời gian dựng bảng và đặt lệnh, có lú
 | Gần 60 phút cho 50 dòng gồm cả chuẩn bị biểu mẫu và nhập kết quả. | Thời gian tự báo cáo, chưa có số đo riêng cho từng công đoạn. |
 | 100 dòng mất khoảng 90 phút. | Ước tính của người dùng. |
 | Khó nhận ra bản hoàn chỉnh giữa nhiều ID và gặp khó khăn về ngôn ngữ. | Trải nghiệm trong môi trường cụ thể. |
-| [Bốn ảnh công việc](docs/02-product/form-walkthrough.md) cho thấy hạng mục trải trên hai hàng và nhiều kiểu nhập kết quả. | Chưa xác định “50 dòng” đếm theo hạng mục, hàng Excel hay ô nhập. |
+| [Hai trang iPad ở chế độ TEST](docs/02-product/form-walkthrough.md#đếm-trên-ảnh) có 24 hạng mục và 121 giá trị hiển thị. | Chưa biết số lần nhập tay hoặc đơn vị của “50 dòng” trong ước tính thời gian. |
 
 [Chi tiết phỏng vấn và cách đo lại](docs/02-product/user-research.md). Chưa đủ dữ liệu để suy rộng ra thị trường.
 

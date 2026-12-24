@@ -1,6 +1,6 @@
 # Tiến độ SmartQC
 
-**23/12/2026 · Project Initialization & Problem Validation** · [Tổng quan](README.md) · [Bàn giao](HANDOFF.md)
+**24/12/2026 · Project Initialization & Problem Validation** · [Tổng quan](README.md) · [Bàn giao](HANDOFF.md)
 
 Proposed là đề xuất chờ quyết định. In Progress là đang thực hiện. Implemented nghĩa là đã có đầu ra cụ thể. Verified yêu cầu kết quả đối chiếu với tiêu chí và phạm vi rõ ràng. Trạng thái tài liệu độc lập với trạng thái tính năng.
 
@@ -13,7 +13,7 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 | Tài liệu Bài 04 | Implemented | [Kiến trúc và dữ liệu](docs/01-learning/architecture-and-data.md) có C4 Context đề xuất và ERD học tập ngoài P0. Chưa xác nhận yêu cầu đo lặp hoặc thiết kế lưu trữ. |
 | Tài liệu Bài 05 | Implemented | [Testing Strategy và Git Workflow](docs/01-learning/testing-and-git.md) có 13 test case dự kiến, bài mẫu regression và ví dụ Git. Chưa chạy test sản phẩm. |
 | Xác thực vấn đề | In Progress | [E1–E7](docs/02-product/user-research.md) gồm lời kể của một người và bốn ảnh công việc. Chưa xác định đơn vị đếm trong E2 hay cách nhận diện vị trí đo. |
-| Dữ liệu cho hai lượt A và B | Verified | [Workbook giả lập](docs/02-product/form-walkthrough.md) mở được trong Excel. Đã đối chiếu 50 mã theo thứ tự và 100 giới hạn với đáp án. Chưa đo thời gian hay thử trên Designer và iPad. |
+| Dữ liệu cho hai lượt A và B | Verified | [Đối chiếu bảng giả lập](docs/02-product/form-walkthrough.md#đối-chiếu-dữ-liệu-giả-lập) khớp 100/100 giới hạn gốc. Đổi F22 trong bộ nhớ chỉ làm đổi Max của CT-17. Chưa đo thời gian hay thử trên Designer và iPad. |
 | Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |
 | Phạm vi thử nghiệm | Proposed | [3 User Stories, 4 Business Rules và 13 Acceptance Criteria](docs/02-product/mvp-scope.md) đang được review. AC-10 đến AC-13 phân biệt cảnh báo mã lặp với lỗi chặn xuất. Chưa chạy test sản phẩm. |
