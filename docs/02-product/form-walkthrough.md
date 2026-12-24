@@ -78,6 +78,16 @@ Dùng môi trường thử được phép, không phát hành thật. Mỗi lư�
 3. **T1** — Min vẫn là 9,90 mm, Max đổi từ 10,20 thành 10,15 mm. Kiểm tra thứ tự, các trường còn lại và đủ 49 hạng mục khác theo bảng gốc.
 4. **T2** — Tìm đúng bản sau sửa, đối chiếu giới hạn thực sự dùng ở trường nhập với giới hạn hiển thị. Ghi số lệnh đặt lại trên CT-17 và trên 49 hạng mục khác. Kiểm tra lịch sử [Revision](competitor-analysis.md) trước khi kết luận từ số ID.
 
+### Đối chiếu cấu hình trước và sau lượt B
+
+Nếu có môi trường thử, dùng file định nghĩa xuất từ Designer của mẫu giả lập. F22 chỉ là địa chỉ trong bảng nguồn. Tìm đúng trường đích theo hạng mục và cột mẫu. Ghi tên phiên bản phần mềm và [cách import](competitor-analysis.md#những-gì-cần-giữ-khi-sửa-dung-sai). So sánh ngay sau import **trước khi đặt lại lệnh**, rồi ghi riêng thời gian sửa nếu có.
+
+| Điểm kiểm tra | Ghi trước và sau | Dấu hiệu cần điều tra |
+| --- | --- | --- |
+| CT-17 ở từng cột mẫu đang dùng | Max in trên mẫu, Min/Max nhập, ngưỡng bình thường đang bật, màu và thông báo | Max in đã đổi nhưng ngưỡng dự kiến vẫn là 10,20 hoặc các cột khác nhau. |
+| CT-16 và CT-18 làm đối chứng | Kiểu trường, giới hạn, index và tham chiếu | Trường ngoài phạm vi sửa thay đổi. Mở rộng kiểm tra đủ 49 hạng mục trước khi kết luận toàn bộ cấu hình được giữ. |
+| Định nghĩa | Bản đang mở, đường import, lựa chọn đánh số lại và lịch sử | Ghi riêng trường hợp không xem được lịch sử. Nếu dừng trước phát hành, chưa kết luận đã tạo Revision. |
+
 ### Nhập thử ở cả hai lượt
 
 Từ T3 đến T4, nếu được phép, thử lần lượt 10,15 và 10,16 mm trên cùng một trường CT-17 ở từng bản. Ghi phản ứng trước khi đổi giá trị. 10,16 nằm trong khoảng cũ và vượt Max mới. 10,15 đúng bằng Max mới, cần quan sát cách xử lý biên. Không suy ra quy tắc phê duyệt từ màu ô. Cảnh báo mã lặp BR-02 chỉ liên quan tới xuất bảng.

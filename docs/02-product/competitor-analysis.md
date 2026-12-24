@@ -20,7 +20,19 @@ Câu hỏi nghiên cứu là người thiết kế có thể sửa một bảng 
 - **Confirmed** — [Hướng dẫn xuất và import lại Excel](https://manuals.i-reporter.jp/create-a-form/setup-a-form/modifyingexcelform_output_reuptake) mô tả việc mở định nghĩa hiện có, import lại file định nghĩa Excel đã chỉnh sửa, lưu và phát hành để cập nhật Revision. Thay đổi sheet có thể ảnh hưởng các tham chiếu.
 - **Not verified** — Chưa rõ người được phỏng vấn dùng file đã xuất từ Designer hay bảng gốc, chọn tạo mới hay cập nhật, và những thiết lập nào bị mất. Chỉ đếm ID chưa đủ để kết luận có mẫu trùng.
 
-Khi được phép thử, dùng một định nghĩa tổng hợp. Đổi một giá trị ở lượt đầu, đổi bố cục ở lượt sau. So sánh lịch sử, tham chiếu và cấu hình trước/sau từng lượt với thao tác tạo mới. Tách số Revision hợp lệ khỏi số định nghĩa độc lập phát sinh ngoài ý muốn.
+### Những gì cần giữ khi sửa dung sai
+
+**Confirmed theo tài liệu hãng** · [Xuất và import lại định nghĩa Excel](https://manuals.i-reporter.jp/create-a-form/setup-a-form/modifyingexcelform_output_reuptake) phân biệt hai cách dùng cùng lệnh `EXCELファイルから作成する`. Khi chưa mở định nghĩa, lệnh trong mục tạo mới sẽ tạo định nghĩa mới. Để cập nhật, mở đúng định nghĩa rồi dùng lệnh trong tab `帳票定義情報設定`. Vì vậy cần ghi cả trạng thái trước khi bấm lệnh.
+
+| Thành phần | Hãng mô tả | Cách kiểm tra ở lượt sửa |
+| --- | --- | --- |
+| `ExcelOutputSetting` | Sheet lưu cấu hình định nghĩa dưới dạng XML. | Giữ nguyên tên và nội dung, không xóa sheet. Giữ nguyên bố cục trong lượt chỉ sửa dung sai. |
+| Comment của ô | Chứa thông tin trường (cluster). | Kiểm tra comment còn ở đúng ô và đối chiếu cấu hình sau import. Chỉ nhìn bố cục chưa đủ. |
+| Cluster index | Đánh số theo sheet. Khi import lại có tùy chọn đánh số lại, có thể ảnh hưởng tích hợp và thứ tự xuất CSV. | Ghi lựa chọn và đối chiếu trường theo sheet, hạng mục và cột mẫu. Index thay đổi chưa chứng minh mất lệnh. |
+
+**Confirmed theo [hướng dẫn trường số](https://manuals.i-reporter.jp/clustertype_settingprocedure/clustertype_settingprocedure/inputnumeric)** · Designer tách giới hạn nhập khỏi ngưỡng bình thường dùng cho màu nền và thông báo. Khi bật cả hai ngưỡng, điều kiện là `Min nhập ≤ Min bình thường < Max bình thường ≤ Max nhập`. [AC-05](mvp-scope.md) cho phép tính ra Min bằng Max trong bảng nguồn. Không thể gán trực tiếp cặp bằng nhau cho cả hai ngưỡng bình thường theo điều kiện này.
+
+**Not verified trên mẫu công việc** · Ảnh Excel E7 có tab `ExcelOutputSetting`, phù hợp với mô tả file xuất từ Designer. Chưa kiểm tra nội dung file, phiên bản đang dùng hoặc đường import thực tế. Bảng một sheet của P0 chỉ dùng để đối chiếu số liệu. Thử [lượt B](form-walkthrough.md#b--sửa-một-hạng-mục) trên định nghĩa giả lập riêng trước khi đánh giá khả năng giữ cấu hình.
 
 ## Các hướng đối chiếu khác
 

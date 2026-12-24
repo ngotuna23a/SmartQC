@@ -14,7 +14,7 @@ Proposed là đề xuất chờ quyết định. In Progress là đang thực hi
 | Tài liệu Bài 05 | Implemented | [Testing Strategy và Git Workflow](docs/01-learning/testing-and-git.md) có 13 test case dự kiến, bài mẫu regression và ví dụ Git. Chưa chạy test sản phẩm. |
 | Xác thực vấn đề | In Progress | [E1–E7](docs/02-product/user-research.md) gồm lời kể của một người và bốn ảnh công việc. Chưa xác định đơn vị đếm trong E2 hay cách nhận diện vị trí đo. |
 | Dữ liệu cho hai lượt A và B | Verified | [Đối chiếu bảng giả lập](docs/02-product/form-walkthrough.md#đối-chiếu-dữ-liệu-giả-lập) khớp 100/100 giới hạn gốc. Đổi F22 trong bộ nhớ chỉ làm đổi Max của CT-17. Chưa đo thời gian hay thử trên Designer và iPad. |
-| Đối chiếu Revision | Verified | [Hai nguồn chính thức](docs/02-product/competitor-analysis.md) mô tả ID theo Revision và import lại định nghĩa. Chỉ xác minh nội dung tài liệu hãng. |
+| Đối chiếu Revision và trường số | Verified | [Tài liệu hãng](docs/02-product/competitor-analysis.md#những-gì-cần-giữ-khi-sửa-dung-sai) mô tả đường import, nơi lưu cấu hình và hai loại giới hạn. Chưa thử trên Designer. |
 | Nguyên nhân phải làm lại | In Progress | [H1–H3](docs/02-product/problem-statement.md) cần được kiểm tra trên tác vụ thực tế với dữ liệu tổng hợp. |
 | Phạm vi thử nghiệm | Proposed | [3 User Stories, 4 Business Rules và 13 Acceptance Criteria](docs/02-product/mvp-scope.md) đang được review. AC-10 đến AC-13 phân biệt cảnh báo mã lặp với lỗi chặn xuất. Chưa chạy test sản phẩm. |
 | Công nghệ và triển khai | Proposed | Chưa duyệt stack, kiến trúc hoặc phát triển ứng dụng. |
